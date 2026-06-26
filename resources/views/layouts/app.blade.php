@@ -13,7 +13,7 @@
     <div class="row">
 
         <!-- Sidebar -->
-        <div class="col-md-3 col-lg-2 bg-primary text-white vh-100">
+       <div class="col-md-3 col-lg-2 text-white vh-100 p-3" style="background-color: #10b981;">
 
             <h3 class="text-center mt-4">KDKMP</h3>
 

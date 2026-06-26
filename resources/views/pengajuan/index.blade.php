@@ -4,7 +4,7 @@
 
 <div class="container">
     <div class="card shadow">
-        <div class="card-header bg-primary text-white">
+       <div class="card-header text-white" style="background-color: #10b981;">c
             <h3>Form Pengajuan Pinjaman</h3>
         </div>
 

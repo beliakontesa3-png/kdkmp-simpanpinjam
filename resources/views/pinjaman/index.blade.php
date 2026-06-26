@@ -29,21 +29,21 @@
 <tr>
 <td>1</td>
 <td>Pinjaman Usaha</td>
-<td>Rp10.000.000</td>
+<td>Rp20.000.000</td>
 <td>1%</td>
 </tr>
 
 <tr>
 <td>2</td>
 <td>Pinjaman Pendidikan</td>
-<td>Rp5.000.000</td>
+<td>Rp2.000.000</td>
 <td>0.5%</td>
 </tr>
 
 <tr>
 <td>3</td>
 <td>Pinjaman Darurat</td>
-<td>Rp2.000.000</td>
+<td>Rp1.000.000</td>
 <td>0%</td>
 </tr>
 
