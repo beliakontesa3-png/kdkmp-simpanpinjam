@@ -4,6 +4,6 @@
 <h2>Profil KDKMP</h2>
 
 <p>
-Bangkit dari bawah, mandiri di tanah sendiri.Menjaga ketahanan pangan & ekonomi lokal se-Sumatera Selatan.
+Bersatu dalam semangat.Bertumbuh dalam proses.Berkarya untuk masa depan.
 </p>
 @endsection

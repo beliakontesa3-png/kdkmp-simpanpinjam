@@ -2,8 +2,7 @@
 
 @section('content')
 
-<div class="p-5 mb-4 bg-primary text-white rounded shadow">
-    <h1>Selamat Datang di KDKMP</h1>
+<div class="p-5 mb-4 text-white rounded shadow" style="background-color: #047857;">    <h1>Selamat Datang di KDKMP</h1>
     <p>
         Unit Simpan Pinjam yang memberikan pelayanan simpanan dan pinjaman
         secara mudah, aman, dan terpercaya.
@@ -41,7 +40,7 @@
             <div class="card-body text-center">
                 <h3>👥</h3>
                 <h5>Anggota</h5>
-                <p>Melayani seluruh anggota KDKMP dengan pelayanan terbaik.</p>
+                <p>Melayani seluruh Masyarakat KDKMP dengan pelayanan terbaik.</p>
             </div>
         </div>
     </div>

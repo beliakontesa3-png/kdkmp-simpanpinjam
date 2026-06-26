@@ -22,14 +22,14 @@
             <tr>
                 <td>1</td>
                 <td>Simpanan Pokok</td>
-                <td>Rp100.000</td>
+                <td>Rp200.000</td>
                 <td>Dibayar saat menjadi anggota</td>
             </tr>
 
             <tr>
                 <td>2</td>
                 <td>Simpanan Wajib</td>
-                <td>Rp50.000 / Bulan</td>
+                <td>Rp100.000 / Bulan</td>
                 <td>Dibayar setiap bulan</td>
             </tr>
 
